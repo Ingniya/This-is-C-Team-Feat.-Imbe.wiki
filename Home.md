@@ -16,17 +16,3 @@
 - Network
 - Motor
 
-# 3. 로봇보드
-## LCD
-## Sensing
-## Network
-## 문제점
-
-
-
-# 4. 구동보드
-## Network
-## Motor
-## 문제점
-
-
